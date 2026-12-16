@@ -1,0 +1,10 @@
+# Справочный список доменов OpenAI / ChatGPT
+# ВАЖНО: этот список сам по себе ничего не разблокирует.
+# Это только входные данные для последующей настройки и тестирования.
+chatgpt.com
+www.chatgpt.com
+chat.openai.com
+openai.com
+www.openai.com
+api.openai.com
+auth.openai.com
